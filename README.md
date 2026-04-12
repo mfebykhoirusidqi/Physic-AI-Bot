@@ -274,5 +274,3 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 </div>
 =======
-=
->>>>>>> 15978cd773a53fdd6786377ab910e916e6531499
