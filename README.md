@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <div align="center">
 
 # ⚛️ NewtonBot — Physics AI Assistant
@@ -272,3 +273,6 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 *Empowering students with AI-driven physics education*
 
 </div>
+=======
+=
+>>>>>>> 15978cd773a53fdd6786377ab910e916e6531499
