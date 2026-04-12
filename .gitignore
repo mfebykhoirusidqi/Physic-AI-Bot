@@ -1,0 +1,57 @@
+# ===========================
+# 🔐 SECURITY - NEVER COMMIT
+# ===========================
+.env
+.env.local
+.env.production
+*.env
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.whl
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# ===========================
+# Logs & Runtime
+# ===========================
+*.log
+bot.log
+bot_status.txt
+*.pid
+
+# ===========================
+# IDE & Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ===========================
+# Docker
+# ===========================
+.dockerignore
+
+# ===========================
+# Misc
+# ===========================
+*.pyc
+*.pyo

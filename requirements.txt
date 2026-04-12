@@ -1,0 +1,5 @@
+pyTelegramBotAPI
+google-genai
+Pillow
+requests
+python-dotenv
